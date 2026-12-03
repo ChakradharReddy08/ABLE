@@ -1,0 +1,11 @@
+{
+  "name": "farm-connect-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node run-dev.js",
+    "start": "node run-dev.js",
+    "build": "npm --prefix Farm-connect-main/frontend run build",
+    "install:frontend": "npm --prefix Farm-connect-main/frontend install"
+  }
+}

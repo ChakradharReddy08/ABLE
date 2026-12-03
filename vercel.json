@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "buildCommand": "npm --prefix Farm-connect-main/frontend install && npm --prefix Farm-connect-main/frontend run build",
+  "outputDirectory": "Farm-connect-main/frontend/build",
+  "framework": "create-react-app",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

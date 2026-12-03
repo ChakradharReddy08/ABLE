@@ -1,0 +1,195 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "AgriConnect",
+      "archetype": "Organic & Earthy",
+      "core_values": ["Trust", "Growth", "Transparency", "Efficiency"],
+      "emotional_tone": "Grounded, Accessible, Professional, Optimistic"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Playfair Display, serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-none",
+        "h2": "text-3xl md:text-5xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body_lg": "text-lg md:text-xl leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+      },
+      "usage_rules": [
+        "Use Playfair Display for all H1-H3 headings to evoke trust and tradition.",
+        "Use Manrope for all body text, UI elements, and data tables for maximum legibility.",
+        "Use JetBrains Mono for pricing numbers and technical data (IDs, coordinates).",
+        "Headings must never be centered by default; use left alignment for strength.",
+        "Use tight tracking (-0.02em) for headings larger than 32px."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#1A4D2E",
+          "foreground": "#FFFFFF",
+          "hover": "#143D24"
+        },
+        "secondary": {
+          "DEFAULT": "#E8F5E9",
+          "foreground": "#1A4D2E"
+        },
+        "accent": {
+          "DEFAULT": "#FFD700",
+          "foreground": "#1A1A1A",
+          "alert": "#FF6B35"
+        },
+        "background": {
+          "DEFAULT": "#F9F9F5",
+          "paper": "#FFFFFF",
+          "subtle": "#F2F2EE"
+        },
+        "text": {
+          "primary": "#1A1A1A",
+          "secondary": "#4A4A4A",
+          "muted": "#71717A"
+        },
+        "border": {
+          "DEFAULT": "#E2E2DC",
+          "focus": "#1A4D2E"
+        }
+      },
+      "usage_rules": [
+        "Primary Green (#1A4D2E) is for primary actions (Buttons) and active states.",
+        "Solar Yellow (#FFD700) is for high-priority alerts or 'New' badges.",
+        "Backgrounds should be Warm Sand (#F9F9F5), not sterile white.",
+        "Text should never be pure black (#000000); use #1A1A1A.",
+        "Use the 'Tinted Grey' rule: Greys should have a slight warm/green tint."
+      ]
+    },
+    "spacing": {
+      "scale": ["p-1", "p-2", "p-4", "p-6", "p-8", "p-12", "p-16", "p-24", "p-32"],
+      "layout_rules": [
+        "Use generous spacing (p-8 to p-12) for marketing sections.",
+        "Use dense spacing (p-4) for dashboard data grids.",
+        "Containers with borders MUST have internal padding (p-6+) to prevent text collision.",
+        "Mobile images must be constrained to max-h-[80vh]."
+      ]
+    },
+    "components": {
+      "buttons": {
+        "base": "rounded-full font-medium transition-all duration-200 active:scale-95",
+        "primary": "bg-[#1A4D2E] text-white hover:bg-[#143D24] shadow-lg hover:shadow-xl",
+        "secondary": "bg-[#E8F5E9] text-[#1A4D2E] hover:bg-[#D0E8D3]",
+        "outline": "border-2 border-[#1A4D2E] text-[#1A4D2E] hover:bg-[#1A4D2E] hover:text-white"
+      },
+      "cards": {
+        "marketing": "bg-white rounded-2xl border border-[#E2E2DC] p-8 shadow-sm hover:shadow-md transition-shadow",
+        "dashboard": "bg-white rounded-xl border border-border p-4 shadow-none"
+      },
+      "inputs": {
+        "style": "rounded-lg border-2 border-[#E2E2DC] bg-white px-4 py-2 focus:border-[#1A4D2E] focus:ring-0 transition-colors"
+      },
+      "navigation": {
+        "glass": "bg-white/80 backdrop-blur-md border-b border-white/20 sticky top-0 z-50"
+      }
+    },
+    "grids": {
+      "marketing": {
+        "type": "Tetris Grid",
+        "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+        "rules": "Use asymmetry. Hero spans 8 cols, supporting content spans 4."
+      },
+      "dashboard": {
+        "type": "Control Room Grid",
+        "classes": "grid grid-cols-1 md:grid-cols-4 gap-4",
+        "rules": "Dense layout. Primary chart spans 2-3 cols. Summary cards span 1."
+      }
+    },
+    "visual_enhancers": {
+      "textures": "Use subtle grain/noise overlays on solid backgrounds to reduce digital flatness.",
+      "shadows": "Use soft, diffuse shadows (shadow-lg) for floating elements. Avoid harsh black shadows.",
+      "borders": "Use 1px borders with 10% opacity for a 'technical' but clean look in dashboards.",
+      "glassmorphism": "Use backdrop-blur-xl with bg-white/70 for overlays and sticky headers."
+    },
+    "motion": {
+      "transitions": "transition-all duration-300 ease-out",
+      "hover": "hover:-translate-y-1 hover:shadow-lg",
+      "loading": "Use skeleton loaders with a shimmering effect, not just spinning circles.",
+      "scroll": "Use 'lenis' for smooth scrolling on marketing pages."
+    },
+    "accessibility": {
+      "contrast": "Ensure 4.5:1 contrast ratio for normal text.",
+      "focus": "Visible focus rings (ring-2 ring-offset-2 ring-[#1A4D2E]) are mandatory.",
+      "testing": "All interactive elements must have data-testid attributes."
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "Hero",
+        "description": "Indian farmer in field, authentic and hopeful",
+        "url": "https://images.unsplash.com/photo-1623211265502-412854043d15?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBmYXJtZXIlMjBmaWVsZHxlbnwwfHx8fDE3NjY2Nzg3NDh8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Indian farmer inspecting crops"
+      },
+      {
+        "category": "Marketplace",
+        "description": "Fresh vegetables at a local market",
+        "url": "https://images.unsplash.com/photo-1609126986933-e3c84f19d49c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMHZlZ2V0YWJsZXMlMjBtYXJrZXR8ZW58MHx8fHwxNzY2Njc4NzUxfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Fresh vegetables display"
+      },
+      {
+        "category": "Logistics",
+        "description": "Railway station logistics/transport",
+        "url": "https://images.unsplash.com/photo-1674817849883-72857e19e36b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjByYWlsd2F5JTIwc3RhdGlvbiUyMGxvZ2lzdGljc3xlbnwwfHx8fDE3NjY2Nzg3NTN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Train transport logistics"
+      },
+      {
+        "category": "Community",
+        "description": "Farmers group or community interaction",
+        "url": "https://images.pexels.com/photos/5458363/pexels-photo-5458363.jpeg",
+        "alt": "Farmers discussing in field"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, rounded joins"
+    }
+  },
+  "implementation_plan": {
+    "phases": [
+      {
+        "name": "Setup",
+        "tasks": [
+          "Install dependencies: lucide-react, framer-motion, clsx, tailwind-merge",
+          "Configure Tailwind theme with new colors and fonts",
+          "Set up global CSS for base styles (fonts, smooth scroll)"
+        ]
+      },
+      {
+        "name": "Components",
+        "tasks": [
+          "Customize Shadcn Button, Input, Card, Dialog to match 'Organic' theme",
+          "Build 'PriceTicker' component (marquee effect)",
+          "Build 'VegetableCard' component"
+        ]
+      },
+      {
+        "name": "Pages",
+        "tasks": [
+          "Landing Page: Hero with farmer image, Feature grid (Tetris), Live Price Ticker",
+          "Dashboard: Sidebar layout, Stats grid (Control Room), Recent Activity list",
+          "Marketplace: Filterable grid of vegetables, Cart summary"
+        ]
+      }
+    ],
+    "universal_guidelines": [
+      "Do not use gradients for backgrounds; use solid warm colors or subtle textures.",
+      "Avoid 'Inter' for headings; strictly use 'Playfair Display'.",
+      "Ensure all interactive elements have hover states (color shift + lift).",
+      "Use 'sonner' for all toast notifications.",
+      "Never center text by default; use left alignment for better readability.",
+      "Add 'data-testid' to all buttons, inputs, and links."
+    ]
+  }
+}

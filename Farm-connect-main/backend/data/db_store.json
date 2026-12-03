@@ -1,0 +1,930 @@
+{
+  "bids": [],
+  "sell_requests": [
+    {
+      "id": "ddadd725-2685-4ccf-89c2-08c45f912ee6",
+      "request_code": "REQ-LET1XZ",
+      "farmer_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "farmer_name": "Ramesh Patil",
+      "farmer_location": "Guntur",
+      "vegetable_name": "Tomato",
+      "quantity_kg": 1500.0,
+      "destination_city": "chennai",
+      "min_price_per_kg": 25.0,
+      "available_date": "2026-11-26",
+      "quality_grade": "B",
+      "description": "Crop Type - Saahoo",
+      "images": [],
+      "bidding_ends_at": "2026-11-27T16:53:14.714534+00:00",
+      "request_status": "BIDDING_CLOSED",
+      "bid_count": 0,
+      "accepted_bid_id": null,
+      "rate_per_kg": 29.0,
+      "transport_cost": 7500.0,
+      "commission": 1500.0,
+      "total_earnings": 34500.0,
+      "status": "approved",
+      "admin_approval": "approved",
+      "approved_at": "2026-11-25T16:54:12.494952+00:00",
+      "rejection_reason": null,
+      "pickup_station": "Nashik Road Station",
+      "pickup_address": "Nashik Road Railway Station, Goods Shed, Nashik, Maharashtra",
+      "collection_point": "Chennai Central",
+      "collection_address": "Chennai Central Station, Park Town, Chennai, Tamil Nadu",
+      "tracking_status": "awaiting_pickup",
+      "created_at": "2026-11-25T16:53:14.714534+00:00",
+      "updated_at": "2026-12-03T04:28:39.943288+00:00"
+    },
+    {
+      "id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "request_code": "REQ-Q5SBL4",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "farmer_location": "Guntur",
+      "vegetable_name": "Potato",
+      "quantity_kg": 0.0,
+      "destination_city": null,
+      "min_price_per_kg": 30.0,
+      "available_date": "2026-12-03",
+      "quality_grade": "A",
+      "description": "oiuytrew",
+      "images": [],
+      "bidding_ends_at": "2026-12-05T05:59:23.760706+00:00",
+      "request_status": "COMPLETED",
+      "bid_count": 0,
+      "accepted_bid_id": null,
+      "rate_per_kg": 28.0,
+      "transport_cost": 280.0,
+      "commission": 56.0,
+      "total_earnings": 1232.0,
+      "status": "delivered",
+      "admin_approval": "approved",
+      "approved_at": "2026-12-03T06:11:40.018771+00:00",
+      "rejection_reason": null,
+      "pickup_station": "Guntur Junction",
+      "pickup_address": "Guntur Junction, Parcel Office, Guntur, Andhra Pradesh",
+      "collection_point": null,
+      "collection_address": null,
+      "tracking_status": "awaiting_pickup",
+      "created_at": "2026-12-03T05:59:23.761168+00:00",
+      "updated_at": "2026-12-03T06:14:57.156121+00:00"
+    }
+  ],
+  "counter_offers": [],
+  "payments": [
+    {
+      "id": "4febb02d-de26-43b4-a26b-65a8c77f4671",
+      "order_id": "order_U7THbqhtc3ZsMe",
+      "receipt": "rcpt_5e60635192",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "request_code": "REQ-Q5SBL4",
+      "vegetable_name": "Potato",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "farmer_location": "Guntur",
+      "buyer_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "buyer_name": "chakriii",
+      "buyer_email": "99230040407@klu.ac.in",
+      "buyer_phone": "3333333333",
+      "quantity_kg": 56.0,
+      "rate_per_kg": 30.0,
+      "produce_amount": 1680.0,
+      "transport_cost": 280.0,
+      "service_fee": 112.0,
+      "total_amount": 2072.0,
+      "total_sale_amount": 2072.0,
+      "final_farmer_amount": 1680.0,
+      "amount_paise": 207200,
+      "currency": "INR",
+      "destination_city": "kolkata",
+      "delivery_address": "",
+      "collection_point": null,
+      "status": "PAYMENT_PENDING",
+      "gateway": "razorpay",
+      "payment_method": "upi",
+      "is_mock": false,
+      "created_at": "2026-12-03T06:12:09.005607+00:00",
+      "updated_at": "2026-12-03T06:12:09.005607+00:00"
+    },
+    {
+      "id": "8965406e-b277-4cc6-8651-f03eaa4c5ca9",
+      "order_id": "order_U7THnwSX5m4g1R",
+      "receipt": "rcpt_6ca803901e",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "request_code": "REQ-Q5SBL4",
+      "vegetable_name": "Potato",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "farmer_location": "Guntur",
+      "buyer_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "buyer_name": "chakriii",
+      "buyer_email": "99230040407@klu.ac.in",
+      "buyer_phone": "3333333333",
+      "quantity_kg": 56.0,
+      "rate_per_kg": 30.0,
+      "produce_amount": 1680.0,
+      "transport_cost": 280.0,
+      "service_fee": 112.0,
+      "total_amount": 2072.0,
+      "total_sale_amount": 2072.0,
+      "final_farmer_amount": 1680.0,
+      "amount_paise": 207200,
+      "currency": "INR",
+      "destination_city": "kolkata",
+      "delivery_address": "",
+      "collection_point": null,
+      "status": "PAYMENT_PENDING",
+      "gateway": "razorpay",
+      "payment_method": "netbanking",
+      "is_mock": false,
+      "created_at": "2026-12-03T06:12:20.043036+00:00",
+      "updated_at": "2026-12-03T06:12:20.043036+00:00"
+    },
+    {
+      "id": "6b11186e-b079-40f7-bb56-40494adb8a64",
+      "order_id": "order_U7TICCp6fr4MzS",
+      "receipt": "rcpt_333fba1568",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "request_code": "REQ-Q5SBL4",
+      "vegetable_name": "Potato",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "farmer_location": "Guntur",
+      "buyer_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "buyer_name": "chakriii",
+      "buyer_email": "99230040407@klu.ac.in",
+      "buyer_phone": "3333333333",
+      "quantity_kg": 56.0,
+      "rate_per_kg": 30.0,
+      "produce_amount": 1680.0,
+      "transport_cost": 280.0,
+      "service_fee": 112.0,
+      "total_amount": 2072.0,
+      "total_sale_amount": 2072.0,
+      "final_farmer_amount": 1680.0,
+      "amount_paise": 207200,
+      "currency": "INR",
+      "destination_city": "kolkata",
+      "delivery_address": "",
+      "collection_point": null,
+      "status": "PAYMENT_PENDING",
+      "gateway": "razorpay",
+      "payment_method": "upi",
+      "is_mock": false,
+      "created_at": "2026-12-03T06:12:42.287601+00:00",
+      "updated_at": "2026-12-03T06:12:42.287601+00:00"
+    },
+    {
+      "id": "67598f4e-7f4c-4f78-afa0-4f450f1000ef",
+      "order_id": "order_U7TK7rYPLHG0PS",
+      "receipt": "rcpt_2e0fcbfd95",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "request_code": "REQ-Q5SBL4",
+      "vegetable_name": "Potato",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "farmer_location": "Guntur",
+      "buyer_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "buyer_name": "chakriii",
+      "buyer_email": "99230040407@klu.ac.in",
+      "buyer_phone": "3333333333",
+      "quantity_kg": 56.0,
+      "rate_per_kg": 30.0,
+      "produce_amount": 1680.0,
+      "transport_cost": 280.0,
+      "service_fee": 112.0,
+      "total_amount": 2072.0,
+      "total_sale_amount": 2072.0,
+      "final_farmer_amount": 1680.0,
+      "amount_paise": 207200,
+      "currency": "INR",
+      "destination_city": "kolkata",
+      "delivery_address": "",
+      "collection_point": null,
+      "status": "PAYMENT_COMPLETED",
+      "gateway": "razorpay",
+      "payment_method": "netbanking",
+      "is_mock": false,
+      "created_at": "2026-12-03T06:14:31.890661+00:00",
+      "updated_at": "2026-12-03T06:14:57.156121+00:00",
+      "razorpay_payment_id": "pay_U7TKDITXMqyWhA",
+      "razorpay_signature": "2b4ac815e147d15310339d1146c2a69b978a5a2d6a4bcbfdd49a66782b689870",
+      "paid_at": "2026-12-03T06:14:57.156121+00:00"
+    }
+  ],
+  "transport_details": [],
+  "transactions": [
+    {
+      "id": "51fdf914-62b3-4a3a-954a-609f17e2394b",
+      "request_id": "ddadd725-2685-4ccf-89c2-08c45f912ee6",
+      "user_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "action": "REQUEST_CREATED",
+      "timestamp": "2026-11-25T16:53:14.714534+00:00",
+      "previous_status": null,
+      "new_status": "OPEN",
+      "metadata": {
+        "request_code": "REQ-LET1XZ",
+        "quantity_kg": 1500.0
+      }
+    },
+    {
+      "id": "b8e98bef-23fa-430e-92eb-b94daf4f130f",
+      "request_id": "ddadd725-2685-4ccf-89c2-08c45f912ee6",
+      "user_id": "fe919c63-9278-4434-9240-e96659782528",
+      "action": "ADMIN_APPROVED",
+      "timestamp": "2026-11-25T16:54:12.496549+00:00",
+      "previous_status": "pending",
+      "new_status": "approved",
+      "metadata": {
+        "admin_id": "fe919c63-9278-4434-9240-e96659782528"
+      }
+    },
+    {
+      "id": "df707422-1963-4fe0-b0d1-1eaf229ca565",
+      "request_id": "ddadd725-2685-4ccf-89c2-08c45f912ee6",
+      "user_id": "system",
+      "action": "BIDDING_CLOSED",
+      "timestamp": "2026-12-03T04:28:39.943288+00:00",
+      "previous_status": "OPEN",
+      "new_status": "BIDDING_CLOSED",
+      "metadata": {}
+    },
+    {
+      "id": "fb71b06c-5129-4967-8b40-53a9b2c694ac",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "user_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "action": "REQUEST_CREATED",
+      "timestamp": "2026-12-03T05:59:23.761439+00:00",
+      "previous_status": null,
+      "new_status": "OPEN",
+      "metadata": {
+        "request_code": "REQ-Q5SBL4",
+        "quantity_kg": 56.0
+      }
+    },
+    {
+      "id": "ed9d1843-a3d0-4bfb-8275-5613c9ed8b61",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "user_id": "fe919c63-9278-4434-9240-e96659782528",
+      "action": "ADMIN_APPROVED",
+      "timestamp": "2026-12-03T06:11:40.021956+00:00",
+      "previous_status": "pending",
+      "new_status": "approved",
+      "metadata": {
+        "admin_id": "fe919c63-9278-4434-9240-e96659782528"
+      }
+    },
+    {
+      "id": "33cec9a8-d888-4fc8-b080-80e1fdfc6428",
+      "request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "user_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "action": "RAZORPAY_PAYMENT_SUCCESS",
+      "timestamp": "2026-12-03T06:14:57.156121+00:00",
+      "previous_status": "PAYMENT_PENDING",
+      "new_status": "PAYMENT_COMPLETED",
+      "metadata": {
+        "payment_id": "67598f4e-7f4c-4f78-afa0-4f450f1000ef",
+        "razorpay_payment_id": "pay_U7TKDITXMqyWhA",
+        "amount": 2072.0,
+        "quantity_kg": 56.0
+      }
+    }
+  ],
+  "notifications": [
+    {
+      "id": "77523341-c1c9-4884-9ba9-e0f325ffa3a8",
+      "user_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "title": "Sell Request Created (Pending Admin Approval)",
+      "message": "REQ-LET1XZ: 1500.0kg of Tomato to Chennai has been submitted for Admin approval. Once approved, it will be enabled in the marketplace for buyers.",
+      "type": "sell_request",
+      "is_read": false,
+      "created_at": "2026-11-25T16:53:14.714534+00:00"
+    },
+    {
+      "id": "5e17e7b6-d434-4519-ab69-5a8395e19334",
+      "user_id": "fe919c63-9278-4434-9240-e96659782528",
+      "title": "New Sell Request Needs Approval",
+      "message": "Farmer Ramesh Patil submitted 1500.0kg of Tomato (REQ-LET1XZ). Please review and accept.",
+      "type": "admin",
+      "is_read": false,
+      "created_at": "2026-11-25T16:53:14.714534+00:00"
+    },
+    {
+      "id": "a93f4dab-eb89-4b16-ab24-f43e58f92d54",
+      "user_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "title": "Nearby Railway Station for Drop-off",
+      "message": "Drop your Tomato at Nashik Road Station (Nashik Road Railway Station, Goods Shed, Nashik, Maharashtra). Our team will collect it there.",
+      "type": "station",
+      "is_read": false,
+      "created_at": "2026-11-25T16:53:14.714534+00:00"
+    },
+    {
+      "id": "9b9dc3ae-d528-4438-a863-7d79f4ad2ebc",
+      "user_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "title": "Sell Request Approved! \u2705",
+      "message": "Your produce listing REQ-LET1XZ (1500.0kg Tomato) has been accepted by Admin and is now live for buyers to purchase.",
+      "type": "approval",
+      "is_read": false,
+      "created_at": "2026-11-25T16:54:12.496549+00:00"
+    },
+    {
+      "id": "8a8dd2a4-3846-4d44-8686-9269a2a363ef",
+      "user_id": "1e98deae-a8a4-4197-8fea-c652fc0b9cbf",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 1500.0kg Tomato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-11-25T16:54:12.496549+00:00"
+    },
+    {
+      "id": "1a18b2f3-d173-4317-b334-8483aaeac6f5",
+      "user_id": "6daaf02e-d0ca-4a81-9087-feb94726c67c",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 1500.0kg Tomato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-11-25T16:54:12.496549+00:00"
+    },
+    {
+      "id": "e496377c-6eb0-4679-856d-8fa75790982e",
+      "user_id": "a26df9bd-f11c-4599-a544-08acb3bae638",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 1500.0kg Tomato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-11-25T16:54:12.498000+00:00"
+    },
+    {
+      "id": "61e6ac76-e324-438d-8a2b-e383f1e14d8a",
+      "user_id": "2b4c28da-beb9-4503-a88f-7b8c6b68f5c3",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 1500.0kg Tomato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-11-25T16:54:12.498000+00:00"
+    },
+    {
+      "id": "3a872258-6434-4cef-aeae-b6b9fe6696d6",
+      "user_id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "title": "Bidding Closed",
+      "message": "Bidding for REQ-LET1XZ (Tomato) has closed with 0 bid(s). Review and select a bid.",
+      "type": "bidding",
+      "is_read": false,
+      "created_at": "2026-12-03T04:28:39.943288+00:00"
+    },
+    {
+      "id": "b1010146-0da5-4e29-a219-cc2957914285",
+      "user_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "title": "Sell Request Created (Pending Admin Approval)",
+      "message": "REQ-Q5SBL4: 56.0kg of Potato has been submitted for Admin approval. Once approved, it will be enabled in the marketplace for buyers.",
+      "type": "sell_request",
+      "is_read": false,
+      "created_at": "2026-12-03T05:59:23.761439+00:00"
+    },
+    {
+      "id": "d2876033-75a2-4a80-9777-848c3d225a53",
+      "user_id": "fe919c63-9278-4434-9240-e96659782528",
+      "title": "New Sell Request Needs Approval",
+      "message": "Farmer hashwanth submitted 56.0kg of Potato (REQ-Q5SBL4). Please review and accept.",
+      "type": "admin",
+      "is_read": false,
+      "created_at": "2026-12-03T05:59:23.761439+00:00"
+    },
+    {
+      "id": "ae7478b3-596f-4d42-9a3e-8a0f6524ec11",
+      "user_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "title": "Nearby Railway Station for Drop-off",
+      "message": "Drop your Potato at Guntur Junction (Guntur Junction, Parcel Office, Guntur, Andhra Pradesh). Our team will collect it there.",
+      "type": "station",
+      "is_read": false,
+      "created_at": "2026-12-03T05:59:23.761439+00:00"
+    },
+    {
+      "id": "bcb492ec-fc7a-4288-a1d8-ab7fa96ffda4",
+      "user_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "title": "Sell Request Approved! \u2705",
+      "message": "Your produce listing REQ-Q5SBL4 (56.0kg Potato) has been accepted by Admin and is now live for buyers to purchase.",
+      "type": "approval",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.022954+00:00"
+    },
+    {
+      "id": "115e7c3b-318e-48c6-afc7-8ba697eea4e9",
+      "user_id": "1e98deae-a8a4-4197-8fea-c652fc0b9cbf",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 56.0kg Potato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.023957+00:00"
+    },
+    {
+      "id": "85835f5a-67af-40e3-8fa8-a51acf8c093e",
+      "user_id": "6daaf02e-d0ca-4a81-9087-feb94726c67c",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 56.0kg Potato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.023957+00:00"
+    },
+    {
+      "id": "4af611c0-4e9a-4490-9dbd-f1939eac35e2",
+      "user_id": "a26df9bd-f11c-4599-a544-08acb3bae638",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 56.0kg Potato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.025106+00:00"
+    },
+    {
+      "id": "adf1a6be-fe07-4cc8-8f29-81c783b6e04a",
+      "user_id": "2b4c28da-beb9-4503-a88f-7b8c6b68f5c3",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 56.0kg Potato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.025106+00:00"
+    },
+    {
+      "id": "4148895e-2fae-479d-8e2a-c72c0b13fbed",
+      "user_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "title": "New Produce Live on Marketplace",
+      "message": "Admin-approved produce available: 56.0kg Potato from Guntur! Click Buy to order.",
+      "type": "marketplace",
+      "is_read": false,
+      "created_at": "2026-12-03T06:11:40.026109+00:00"
+    },
+    {
+      "id": "53326493-0320-4017-bc43-aa87947ca14a",
+      "user_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "title": "Payment Received via Razorpay! \ud83d\udcb0",
+      "message": "You received \u20b91680.00 from chakriii for 56.0kg of Potato (Ref: REQ-Q5SBL4). Please prepare for dispatch.",
+      "type": "payment",
+      "is_read": false,
+      "created_at": "2026-12-03T06:14:57.156121+00:00"
+    },
+    {
+      "id": "aec16e07-6397-4ae5-be2c-16cb8e09f76d",
+      "user_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "title": "Payment Successful! Order Confirmed \ud83c\udf89",
+      "message": "Your payment of \u20b92072.00 for 56.0kg of Potato is confirmed. Razorpay ID: pay_U7TKDITXMqyWhA.",
+      "type": "payment",
+      "is_read": false,
+      "created_at": "2026-12-03T06:14:57.171749+00:00"
+    },
+    {
+      "id": "21de07ba-1292-4241-b135-f97e4e937240",
+      "user_id": "admin",
+      "title": "New Order Paid via Razorpay",
+      "message": "Buyer chakriii paid \u20b92072.00 for 56.0kg of Potato (Farmer: hashwanth).",
+      "type": "admin",
+      "is_read": false,
+      "created_at": "2026-12-03T06:14:57.171749+00:00"
+    }
+  ],
+  "files": [],
+  "otp_verifications": [
+    {
+      "email": "luffymail.1999@gmail.com",
+      "otp": "237708",
+      "created_at": "2026-11-25T15:44:22.209022+00:00",
+      "expires_at": "2026-11-25T15:54:22.209022+00:00",
+      "attempts": 0,
+      "verified": false,
+      "purpose": "signup"
+    }
+  ],
+  "prices": [
+    {
+      "id": "b95d3bea-d786-49e5-9749-117f1b6b4ba9",
+      "vegetable_name": "Tomato",
+      "kolkata_price": 26.0,
+      "chennai_price": 34.0,
+      "delhi_price": 24.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "cbfd53e3-c801-479f-8af0-a24d6fec610e",
+      "vegetable_name": "Potato",
+      "kolkata_price": 20.0,
+      "chennai_price": 28.0,
+      "delhi_price": 22.5,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "914fdb3a-34d5-45e1-9dfc-128cb65c693c",
+      "vegetable_name": "Onion",
+      "kolkata_price": 42.0,
+      "chennai_price": 48.0,
+      "delhi_price": 40.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "down",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "17aaff46-12a9-435a-a7dc-7895bd0b2859",
+      "vegetable_name": "Cabbage",
+      "kolkata_price": 15.0,
+      "chennai_price": 22.0,
+      "delhi_price": 14.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "down",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "1f5e5c05-8cb2-4467-a97e-6d73824d3f23",
+      "vegetable_name": "Cauliflower",
+      "kolkata_price": 18.0,
+      "chennai_price": 25.0,
+      "delhi_price": 16.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "down",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "2c96eb33-f2a9-42fe-bb50-3577a492c060",
+      "vegetable_name": "Carrot",
+      "kolkata_price": 28.0,
+      "chennai_price": 38.0,
+      "delhi_price": 24.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "095463fa-a310-401f-ab9b-a7c6399927f0",
+      "vegetable_name": "Brinjal",
+      "kolkata_price": 24.0,
+      "chennai_price": 32.0,
+      "delhi_price": 22.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "down",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "id": "d2eafd55-a50c-4c3a-9714-5c534b33732b",
+      "vegetable_name": "Spinach",
+      "kolkata_price": 16.0,
+      "chennai_price": 24.0,
+      "delhi_price": 14.0,
+      "unit": "per kg",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI"
+    },
+    {
+      "vegetable_name": "Green chilli",
+      "kolkata_price": 45.0,
+      "chennai_price": 52.0,
+      "delhi_price": 42.0,
+      "unit": "per kg",
+      "market_trend": "up",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_green_chilli"
+    },
+    {
+      "vegetable_name": "Ladyfinger",
+      "kolkata_price": 38.0,
+      "chennai_price": 44.0,
+      "delhi_price": 35.0,
+      "unit": "per kg",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_ladyfinger"
+    },
+    {
+      "vegetable_name": "Ginger",
+      "kolkata_price": 95.0,
+      "chennai_price": 110.0,
+      "delhi_price": 90.0,
+      "unit": "per kg",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_ginger"
+    },
+    {
+      "vegetable_name": "Garlic",
+      "kolkata_price": 140.0,
+      "chennai_price": 160.0,
+      "delhi_price": 130.0,
+      "unit": "per kg",
+      "market_trend": "up",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_garlic"
+    },
+    {
+      "vegetable_name": "Capsicum",
+      "kolkata_price": 40.0,
+      "chennai_price": 55.0,
+      "delhi_price": 36.0,
+      "unit": "per kg",
+      "market_trend": "stable",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_capsicum"
+    },
+    {
+      "vegetable_name": "Green peas",
+      "kolkata_price": 35.0,
+      "chennai_price": 50.0,
+      "delhi_price": 30.0,
+      "unit": "per kg",
+      "market_trend": "down",
+      "source": "Google Gemini Live AI",
+      "updated_at": "2026-12-03T05:28:44.804749+00:00",
+      "id": "veg_green_peas"
+    }
+  ],
+  "price_sync_logs": [
+    {
+      "timestamp": "2026-09-24T18:07:26.473693+00:00",
+      "date": "2026-09-24",
+      "status": "success",
+      "vegetables_synced": 14,
+      "provider": "Google Gemini Live Intelligence"
+    },
+    {
+      "timestamp": "2026-09-24T18:11:18.568703+00:00",
+      "date": "2026-09-24",
+      "status": "success",
+      "vegetables_synced": 14,
+      "provider": "Google Gemini Live Intelligence"
+    },
+    {
+      "timestamp": "2026-09-24T19:52:21.217544+00:00",
+      "date": "2026-09-24",
+      "status": "success",
+      "vegetables_synced": 14,
+      "provider": "Google Gemini Live Intelligence"
+    },
+    {
+      "timestamp": "2026-11-25T15:35:54.962125+00:00",
+      "date": "2026-11-25",
+      "status": "success",
+      "vegetables_synced": 14,
+      "provider": "Google Gemini Live Intelligence"
+    },
+    {
+      "timestamp": "2026-12-03T05:28:44.804749+00:00",
+      "date": "2026-12-03",
+      "status": "success",
+      "vegetables_synced": 14,
+      "provider": "Google Gemini Live Intelligence"
+    }
+  ],
+  "users": [
+    {
+      "id": "fe919c63-9278-4434-9240-e96659782528",
+      "name": "Admin",
+      "email": "admin@agriconnect.com",
+      "password": "$2b$12$BAPIuG/ELTjP5GheAenSweR7Lp6xfnI77dNSNV4MskNGxGqquEx3e",
+      "phone": "9999999999",
+      "role": "admin",
+      "city": null,
+      "company": null,
+      "address": null,
+      "created_at": "2026-09-24T18:08:08.336248+00:00"
+    },
+    {
+      "id": "0979490b-4833-4b7b-bb4e-9683b57542e5",
+      "name": "Ramesh Patil",
+      "email": "farmer@agriconnect.com",
+      "password": "$2b$12$htXpv3XcNYMhpzKkPbiSYeN8eT813kAcaDKZ8pEMqQZ9SZYBlIvy2",
+      "phone": "9876543210",
+      "role": "farmer",
+      "city": "nashik",
+      "company": null,
+      "address": null,
+      "created_at": "2026-09-24T18:08:08.873428+00:00"
+    },
+    {
+      "id": "1e98deae-a8a4-4197-8fea-c652fc0b9cbf",
+      "name": "Suresh Traders",
+      "email": "buyer@agriconnect.com",
+      "password": "$2b$12$IPghG9fvdLsr9yVXK9psf.8Bd3p96Meb0mwQuIuXxHxw.rbCrXWs2",
+      "phone": "9123456780",
+      "role": "buyer",
+      "city": "kolkata",
+      "company": "Suresh Traders Pvt Ltd",
+      "address": null,
+      "created_at": "2026-09-24T18:08:09.394761+00:00"
+    },
+    {
+      "id": "6daaf02e-d0ca-4a81-9087-feb94726c67c",
+      "name": "Meena Wholesale",
+      "email": "buyer2@agriconnect.com",
+      "password": "$2b$12$X0xWOZCsPJ81fA5QigFEj.5ZmlKsh7O8O5dPC1e2rQWiFOGxSURg6",
+      "phone": "9123456781",
+      "role": "buyer",
+      "city": "chennai",
+      "company": "Meena Wholesale Co",
+      "address": null,
+      "created_at": "2026-09-24T18:08:09.917367+00:00"
+    },
+    {
+      "id": "a26df9bd-f11c-4599-a544-08acb3bae638",
+      "name": "Delhi Fresh Mart",
+      "email": "buyer3@agriconnect.com",
+      "password": "$2b$12$/eu5v0UsCgrdKZJU0H2k8uhs0Ctf1wq2OxhIoqnG2YFJdt/E9hqkm",
+      "phone": "9123456782",
+      "role": "buyer",
+      "city": "delhi",
+      "company": "Delhi Fresh Mart",
+      "address": null,
+      "created_at": "2026-09-24T18:08:10.440725+00:00"
+    },
+    {
+      "name": "chakri",
+      "email": "haswanthsai03@gmail.com",
+      "password": "$2b$12$ZmC6TjrPyC.ZAb3SpbAmbeJH4L/I8FwoLJ66x5Cr6VW2Vq2mzieFu",
+      "phone": "9392171167",
+      "role": "farmer",
+      "city": "guntur",
+      "address": "",
+      "company": null,
+      "id": "fb7a3a7c-0943-452a-87a4-22c06ee59bb8",
+      "created_at": "2026-09-24T18:48:12.577618+00:00"
+    },
+    {
+      "name": "haswanth",
+      "email": "seeku2005@gmail.com",
+      "password": "$2b$12$V0nBExvUMTK6xzAdiMIK7OC80LpAUwBsLSABA2knufd8ffRKrXiAa",
+      "phone": "9121631632",
+      "role": "buyer",
+      "city": "chennai",
+      "address": "",
+      "company": null,
+      "id": "2b4c28da-beb9-4503-a88f-7b8c6b68f5c3",
+      "created_at": "2026-09-24T18:50:21.460213+00:00"
+    },
+    {
+      "name": "chakriii",
+      "email": "99230040407@klu.ac.in",
+      "password": "$2b$12$JMsIW05pNJ/sjf/2cyinCerya9gsVJPiLmOBSrWc3vqofgRM/t/N2",
+      "phone": "3333333333",
+      "role": "buyer",
+      "city": "delhi",
+      "address": "",
+      "company": null,
+      "id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "created_at": "2026-12-03T05:56:42.590960+00:00"
+    },
+    {
+      "name": "hashwanth",
+      "email": "99230040695@klu.ac.in",
+      "password": "$2b$12$5lCr4ko2aNjuCS1e7v7egekzqSohdoOnkaZRxujM6g7N67T/8Nurm",
+      "phone": "4444444444",
+      "role": "farmer",
+      "city": "guntur",
+      "address": "",
+      "company": null,
+      "id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "created_at": "2026-12-03T05:58:14.090389+00:00"
+    }
+  ],
+  "collection_points": [
+    {
+      "id": "ce314165-b949-4543-995e-820e112b0266",
+      "name": "Howrah Junction",
+      "city": "kolkata",
+      "address": "Howrah Station, Near Platform 1, Howrah, West Bengal",
+      "railway_station": "Howrah Junction",
+      "is_active": true
+    },
+    {
+      "id": "5e8fa753-e5b1-4ecc-ab3e-ce551e8043fe",
+      "name": "Sealdah Station",
+      "city": "kolkata",
+      "address": "Sealdah Station, Near Main Gate, Kolkata, West Bengal",
+      "railway_station": "Sealdah",
+      "is_active": true
+    },
+    {
+      "id": "529c8f1d-b0d9-4e52-b47d-806791f03786",
+      "name": "Chennai Central",
+      "city": "chennai",
+      "address": "Chennai Central Station, Park Town, Chennai, Tamil Nadu",
+      "railway_station": "Chennai Central",
+      "is_active": true
+    },
+    {
+      "id": "34ce0e4c-04ce-4868-8691-abb9924e0b8e",
+      "name": "Chennai Egmore",
+      "city": "chennai",
+      "address": "Egmore Station, Gandhi Irwin Road, Chennai, Tamil Nadu",
+      "railway_station": "Chennai Egmore",
+      "is_active": true
+    },
+    {
+      "id": "f0f9944f-de86-463c-9773-d6a601c7d7d2",
+      "name": "New Delhi Railway Station",
+      "city": "delhi",
+      "address": "New Delhi Railway Station, Paharganj, New Delhi",
+      "railway_station": "New Delhi",
+      "is_active": true
+    },
+    {
+      "id": "ce0b0b8b-2f1d-4726-8045-4b65b49d5035",
+      "name": "Old Delhi Station",
+      "city": "delhi",
+      "address": "Old Delhi Station, Chandni Chowk, Delhi",
+      "railway_station": "Old Delhi",
+      "is_active": true
+    },
+    {
+      "id": "afd8bd1d-6df2-475e-a5f8-b81866a2e1cb",
+      "name": "Nashik Road Station",
+      "city": "nashik",
+      "address": "Nashik Road Railway Station, Goods Shed, Nashik, Maharashtra",
+      "railway_station": "Nashik Road",
+      "is_active": true
+    },
+    {
+      "id": "e0fb2799-cd77-48c2-98af-9830d78dfd8c",
+      "name": "Guntur Junction",
+      "city": "guntur",
+      "address": "Guntur Junction, Parcel Office, Guntur, Andhra Pradesh",
+      "railway_station": "Guntur Junction",
+      "is_active": true
+    },
+    {
+      "id": "26d804fb-328b-4f8c-8080-a8b627573d87",
+      "name": "Nagpur Junction",
+      "city": "nagpur",
+      "address": "Nagpur Junction, Goods Yard, Nagpur, Maharashtra",
+      "railway_station": "Nagpur Junction",
+      "is_active": true
+    },
+    {
+      "id": "2f435056-1c81-48ad-81d6-83b724605c2d",
+      "name": "Indore Junction",
+      "city": "indore",
+      "address": "Indore Junction, Parcel Office, Indore, Madhya Pradesh",
+      "railway_station": "Indore Junction",
+      "is_active": true
+    },
+    {
+      "id": "df1c248c-9c42-4349-9e60-256b6942320f",
+      "name": "Bhubaneswar Station",
+      "city": "bhubaneswar",
+      "address": "Bhubaneswar Railway Station, Goods Shed, Odisha",
+      "railway_station": "Bhubaneswar",
+      "is_active": true
+    },
+    {
+      "id": "743ab841-de93-4aad-a4be-af1c505c5274",
+      "name": "Bhopal Junction",
+      "city": "bhopal",
+      "address": "Bhopal Junction, Parcel Office, Bhopal, Madhya Pradesh",
+      "railway_station": "Bhopal Junction",
+      "is_active": true
+    }
+  ],
+  "settings": [
+    {
+      "key": "pricing",
+      "service_fee_per_kg": 2.0,
+      "default_transport_per_kg": 5.0,
+      "commission_per_kg": 1.0
+    }
+  ],
+  "buy_requests": [
+    {
+      "id": "fb6b6a6d-f58d-405d-8316-cba63a58c5f7",
+      "buyer_id": "dbec3941-816d-49cd-9d42-4d8aa6ecf6dc",
+      "buyer_name": "chakriii",
+      "farmer_id": "4d110c29-bfd9-4b21-b638-34694af2fdb2",
+      "farmer_name": "hashwanth",
+      "vegetable_name": "Potato",
+      "quantity_kg": 56.0,
+      "rate_per_kg": 30.0,
+      "total_amount": 2072.0,
+      "preferred_city": "kolkata",
+      "delivery_address": "",
+      "collection_point": null,
+      "assigned_sell_request_id": "a3756812-6f18-409e-a603-68f1067e526d",
+      "payment_id": "67598f4e-7f4c-4f78-afa0-4f450f1000ef",
+      "razorpay_payment_id": "pay_U7TKDITXMqyWhA",
+      "razorpay_order_id": "order_U7TK7rYPLHG0PS",
+      "payment_status": "PAID",
+      "status": "confirmed",
+      "tracking_status": "picked_up",
+      "created_at": "2026-12-03T06:14:57.156121+00:00",
+      "updated_at": "2026-12-03T06:14:57.156121+00:00"
+    }
+  ]
+}

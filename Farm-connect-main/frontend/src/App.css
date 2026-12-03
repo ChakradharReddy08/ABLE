@@ -1,0 +1,155 @@
+/* ABLE Custom Styles */
+
+/* Primary button styles */
+.btn-primary {
+    @apply bg-[#1A4D2E] text-white rounded-full px-6 py-3 font-medium transition-all duration-200 hover:bg-[#143D24] active:scale-95 shadow-lg hover:shadow-xl;
+}
+
+.btn-secondary {
+    @apply bg-[#E8F5E9] text-[#1A4D2E] rounded-full px-6 py-3 font-medium transition-all duration-200 hover:bg-[#D0E8D3] active:scale-95;
+}
+
+.btn-outline {
+    @apply border-2 border-[#1A4D2E] text-[#1A4D2E] rounded-full px-6 py-3 font-medium transition-all duration-200 hover:bg-[#1A4D2E] hover:text-white active:scale-95;
+}
+
+/* Card styles */
+.card-marketing {
+    @apply bg-white rounded-2xl border border-[#E2E2DC] p-8 shadow-sm hover:shadow-md transition-shadow;
+}
+
+.card-dashboard {
+    @apply bg-white rounded-xl border border-border p-4 shadow-none;
+}
+
+/* Input styles */
+.input-field {
+    @apply rounded-lg border-2 border-[#E2E2DC] bg-white px-4 py-2 focus:border-[#1A4D2E] focus:ring-0 transition-colors outline-none w-full;
+}
+
+/* Navigation */
+.nav-glass {
+    @apply bg-white/80 backdrop-blur-md border-b border-white/20 sticky top-0 z-50;
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(135deg, #F9F9F5 0%, #E8F5E9 100%);
+}
+
+/* Price card */
+.price-card {
+    @apply bg-white rounded-xl border border-[#E2E2DC] p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+}
+
+/* Sidebar */
+.sidebar {
+    @apply bg-[#1A4D2E] text-white min-h-screen w-64 p-6;
+}
+
+.sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-colors hover:bg-white/10;
+}
+
+.sidebar-link.active {
+    @apply bg-white/20;
+}
+
+/* Stats card */
+.stats-card {
+    @apply bg-white rounded-xl border border-[#E2E2DC] p-6 flex flex-col;
+}
+
+.stats-value {
+    @apply text-3xl font-bold text-[#1A4D2E] font-mono;
+}
+
+.stats-label {
+    @apply text-sm text-muted-foreground mt-1;
+}
+
+/* Table styles */
+.data-table {
+    @apply w-full bg-white rounded-xl border border-[#E2E2DC] overflow-hidden;
+}
+
+.data-table th {
+    @apply px-4 py-3 text-left text-sm font-medium text-muted-foreground bg-[#F9F9F5] border-b;
+}
+
+.data-table td {
+    @apply px-4 py-3 text-sm border-b border-[#E2E2DC];
+}
+
+.data-table tr:last-child td {
+    @apply border-b-0;
+}
+
+.data-table tr:hover {
+    @apply bg-[#F9F9F5];
+}
+
+/* Badge */
+.badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+/* Notification bell */
+.notification-badge {
+    @apply absolute -top-1 -right-1 bg-red-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center;
+}
+
+/* Tracking timeline */
+.tracking-timeline {
+    @apply relative pl-8 before:absolute before:left-3 before:top-0 before:bottom-0 before:w-0.5 before:bg-[#E2E2DC];
+}
+
+.tracking-step {
+    @apply relative pb-8 last:pb-0;
+}
+
+.tracking-step::before {
+    content: '';
+    @apply absolute left-[-20px] top-1 w-4 h-4 rounded-full bg-[#E2E2DC] border-2 border-white;
+}
+
+.tracking-step.active::before {
+    @apply bg-[#1A4D2E];
+}
+
+.tracking-step.completed::before {
+    @apply bg-[#22C55E];
+}
+
+/* Form group */
+.form-group {
+    @apply mb-4;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-foreground mb-1.5;
+}
+
+/* Calculator display */
+.calculator-display {
+    @apply bg-[#1A4D2E] text-white p-6 rounded-xl;
+}
+
+.calculator-row {
+    @apply flex justify-between py-2 border-b border-white/20 last:border-0;
+}
+
+.calculator-total {
+    @apply flex justify-between py-3 mt-2 text-xl font-bold border-t-2 border-[#FFD700];
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+    .sidebar {
+        @apply fixed left-0 top-0 bottom-0 transform -translate-x-full transition-transform z-50;
+    }
+    
+    .sidebar.open {
+        @apply translate-x-0;
+    }
+}
